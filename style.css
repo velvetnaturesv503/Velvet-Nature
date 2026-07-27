@@ -1,0 +1,344 @@
+/* ======================================
+   ESTILOS GENERALES
+====================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#FFF8FC;
+    color:#555;
+}
+
+/* ======================================
+   ENCABEZADO
+====================================== */
+
+header{
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 50px;
+    box-shadow:0 3px 8px rgba(0,0,0,.10);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    width:150px;
+}
+
+/* ======================================
+   MENÚ
+====================================== */
+
+nav{
+    display:flex;
+    align-items:center;
+}
+
+nav a{
+    text-decoration:none;
+    color:#B0308C;
+    margin-left:25px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#E754A6;
+}
+
+/* ======================================
+   BANNER
+====================================== */
+
+.banner{
+    background:linear-gradient(135deg,#FCE4EC,#F3E5F5);
+    height:500px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.banner h1{
+    font-size:60px;
+    color:#8E24AA;
+    margin-bottom:15px;
+}
+
+.banner p{
+    font-size:22px;
+    max-width:700px;
+    color:#666;
+}
+
+.boton{
+    margin-top:30px;
+    background:#EC4899;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.boton:hover{
+    background:#C2185B;
+}
+
+/* ======================================
+   CATÁLOGO
+====================================== */
+
+.catalogo{
+    padding:70px 8%;
+}
+
+.catalogo h2{
+    text-align:center;
+    color:#8E24AA;
+    font-size:36px;
+    margin-bottom:40px;
+}
+
+.productos{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.producto{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,.10);
+    transition:.3s;
+}
+
+.producto:hover{
+    transform:translateY(-5px);
+}
+
+.producto img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.producto h3{
+    margin-top:15px;
+    color:#8E24AA;
+}
+
+.producto p{
+    margin:12px 0;
+    line-height:1.6;
+}
+
+.precio{
+    color:#C2185B;
+    font-size:22px;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+.btn-producto{
+    display:inline-block;
+    margin-top:10px;
+    background:#EC4899;
+    color:white;
+    text-decoration:none;
+    padding:10px 22px;
+    border-radius:25px;
+    transition:.3s;
+}
+
+.btn-producto:hover{
+    background:#C2185B;
+}
+
+/* ======================================
+   NOSOTROS
+====================================== */
+
+.nosotros{
+    background:#FFF8FC;
+    padding:70px 8%;
+}
+
+.nosotros h2{
+    text-align:center;
+    color:#8E24AA;
+    font-size:36px;
+    margin-bottom:30px;
+}
+
+.cuadro-nosotros{
+    background:white;
+    max-width:900px;
+    margin:auto;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.10);
+}
+
+.cuadro-nosotros p{
+    font-size:18px;
+    line-height:1.8;
+    text-align:justify;
+}
+
+/* ======================================
+   CONTACTO
+====================================== */
+
+.contacto{
+    background:#FCE4EC;
+    padding:70px 8%;
+}
+
+.contacto h2{
+    text-align:center;
+    color:#8E24AA;
+    font-size:36px;
+    margin-bottom:30px;
+}
+
+.cuadro-contacto{
+    background:white;
+    max-width:500px;
+    margin:auto;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.10);
+}
+
+.cuadro-contacto p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* ======================================
+   FOOTER
+====================================== */
+
+footer{
+    background:#8E24AA;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+footer p{
+    margin:0;
+}
+
+/* ======================================
+   RESPONSIVE - TABLETS
+====================================== */
+
+@media screen and (max-width:992px){
+
+    header{
+        padding:20px;
+    }
+
+    .productos{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .banner h1{
+        font-size:45px;
+    }
+
+    .banner p{
+        font-size:20px;
+    }
+
+}
+
+/* ======================================
+   RESPONSIVE - CELULARES
+====================================== */
+
+@media screen and (max-width:768px){
+
+    header{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav{
+        flex-direction:column;
+        margin-top:15px;
+    }
+
+    nav a{
+        margin:10px 0;
+    }
+
+    .banner{
+        height:420px;
+    }
+
+    .banner h1{
+        font-size:35px;
+    }
+
+    .banner p{
+        font-size:18px;
+    }
+
+    .productos{
+        grid-template-columns:1fr;
+    }
+
+    .logo{
+        width:120px;
+    }
+
+}
+
+/* ======================================
+   CELULARES PEQUEÑOS
+====================================== */
+
+@media screen and (max-width:480px){
+
+    .banner{
+        height:380px;
+    }
+
+    .banner h1{
+        font-size:30px;
+    }
+
+    .banner p{
+        font-size:16px;
+    }
+
+    .catalogo h2,
+    .nosotros h2,
+    .contacto h2{
+        font-size:30px;
+    }
+
+    .cuadro-nosotros p,
+    .cuadro-contacto p{
+        font-size:16px;
+    }
+
+}
