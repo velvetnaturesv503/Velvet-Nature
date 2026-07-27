@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://velvetnaturesv503.github.io/Velvet-Nature/sitemap.xml
